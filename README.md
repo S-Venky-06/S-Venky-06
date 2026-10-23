@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @S-Venky-06 aka Sama Venkatesh. I am in B.Tech 3rd Year at Geethanjali College Of engineering and Technology
+- 👋 Hi, I’m @S-Venky-06 aka Sama Venkatesh. I am in B.Tech 4th Year at Geethanjali College Of engineering and Technology
 - 👀 I’m interested in Coding,Exploring new technologies and playing games 
 - 🌱 I’m an cyber security enthusiast
 - 📫 How to reach me Linked Profile in my bio
