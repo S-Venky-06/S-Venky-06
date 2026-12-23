@@ -1,10 +1,37 @@
-- 👋 Hi, I’m @S-Venky-06 aka Sama Venkatesh. I am in B.Tech 4th Year at Geethanjali College Of engineering and Technology
-- 👀 I’m interested in Coding,Exploring new technologies and playing games 
-- 🌱 I’m an cyber security enthusiast
-- 📫 How to reach me Linked Profile in my bio
-- ⚡ Fun fact: "Code is like humor—when you have to explain it, it's bad. 💻😄"
+<h1 align="center">Sama Venkatesh</h1>
 
-<!---
-S-Venky-06/S-Venky-06 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=520&lines=Cybersecurity+%7C+Digital+Forensics;Building+security+tools+in+Python;Full-stack+projects+on+AWS" alt="Cybersecurity, digital forensics, security tools in Python, full-stack projects on AWS" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/s-s-s-venkatesh-ab0859291/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://github.com/S-Venky-06?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+</p>
+
+## About me
+
+I'm a final-year B.Tech student at Geethanjali College of Engineering and Technology, Hyderabad. I build security tools, mostly around phishing detection, Android forensics and malicious file detection, and I enjoy shipping full-stack projects too.
+
+## Featured projects
+
+| Project | What it does | Built with |
+| :--- | :--- | :--- |
+| [**PhoneTrace**](https://github.com/S-Venky-06/Phone-Trace) | Android forensics workstation that rebuilds a phone's timeline and checks it against a suspect's alibi | Python, PyQt6, SQLite |
+| [**PhishGuard AI**](https://github.com/S-Venky-06/PhishGuard_AI) | Phishing detector that combines four ML models and explains why a message was flagged | Python, Flask, scikit-learn |
+| [**File Upload Checker**](https://github.com/S-Venky-06/FILE-UPLOAD-CHECKER) | Catches malicious uploads using MIME checks and YARA rules, then quarantines them | Python, Flask, YARA |
+| [**Box, Box, Freeze!**](https://github.com/S-Venky-06/box-box-freeze) · [Play](https://dvjf3yk1a2w0o.cloudfront.net/) | Real-time 6-car 3D multiplayer racer, built for Winter Hacks | Three.js, React, WebSockets, AWS |
+| [**CS Club Website**](https://github.com/S-Venky-06/CS-CLUB-WEBSITE) · [Visit](https://cs-club-website-ochre.vercel.app) | Website and management system for my college's Cybersecurity Club | Next.js, TypeScript, Express |
+
+## Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,js,ts,java,flask,sklearn,react,nextjs,nodejs,express,tailwind,threejs,aws,docker,dynamodb,sqlite,git&perline=9" alt="Python, JavaScript, TypeScript, Java, Flask, scikit-learn, React, Next.js, Node.js, Express, Tailwind CSS, Three.js, AWS, Docker, DynamoDB, SQLite, Git" />
+</p>
+
+## Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/snake.svg" alt="Snake animation eating my contribution graph" />
+</picture>
