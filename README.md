@@ -35,9 +35,31 @@ I'm a final-year B.Tech student at Geethanjali College of Engineering and Techno
 
 ## Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,java,flask,sklearn,react,nextjs,nodejs,express,tailwind,threejs,aws,docker,dynamodb,sqlite,git&perline=9" alt="Python, JavaScript, TypeScript, Java, Flask, scikit-learn, React, Next.js, Node.js, Express, Tailwind CSS, Three.js, AWS, Docker, DynamoDB, SQLite, Git" />
-</p>
+<table>
+  <tr>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=py" width="44" height="44" alt="" /><br />Python</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="" /><br />JavaScript</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="" /><br />TypeScript</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=java" width="44" height="44" alt="" /><br />Java</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="" /><br />React</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nextjs" width="44" height="44" alt="" /><br />Next.js</td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="" /><br />Tailwind CSS</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=threejs" width="44" height="44" alt="" /><br />Three.js</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="" /><br />Node.js</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="" /><br />Express</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="" /><br />Flask</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="" /><br />scikit-learn</td>
+  </tr>
+  <tr>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=sqlite" width="44" height="44" alt="" /><br />SQLite</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=dynamodb" width="44" height="44" alt="" /><br />DynamoDB</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="" /><br />AWS</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="" /><br />Docker</td>
+    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="" /><br />Git</td>
+  </tr>
+</table>
 
 ## Contributions
 
