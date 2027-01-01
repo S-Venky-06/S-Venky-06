@@ -11,7 +11,17 @@
 
 ## About me
 
-I'm a final-year B.Tech student at Geethanjali College of Engineering and Technology, Hyderabad. I build security tools, mostly around phishing detection, Android forensics and malicious file detection, and I enjoy shipping full-stack projects too.
+I'm a final-year B.Tech student at Geethanjali College of Engineering and Technology, Hyderabad. I build security tools, mostly around phishing detection, Android forensics and malicious file detection, and I enjoy shipping full-stack projects too. I also find and fix bugs in open-source security tools.
+
+## Security research & open source
+
+| Project | Contribution | Result |
+| :--- | :--- | :--- |
+| [**Crush**](https://github.com/kalink0/crush-forensics) | Found a path traversal: a crafted iTunes backup could expose files from the examiner's own machine | [Advisory GHSA-8qpf-cxfh-9rr8](https://github.com/kalink0/crush-forensics/security/advisories/GHSA-8qpf-cxfh-9rr8), fixed in v0.27.1 |
+| [**maigret**](https://github.com/soxoj/maigret) | Stopped PDF reports from revealing the user's real IP when a proxy is set | [Merged, #3897](https://github.com/soxoj/maigret/pull/3897) |
+| [**Atomic Red Team**](https://github.com/redcanaryco/atomic-red-team) | Fixed a Linux/macOS discovery test (T1082) that broke on paths with spaces | [Merged, #3436](https://github.com/redcanaryco/atomic-red-team/pull/3436) |
+| [**Zircolite**](https://github.com/wagga40/Zircolite) | Fixed valid JSON logs being rejected when a number was split between reads | [Merged, #165](https://github.com/wagga40/Zircolite/pull/165) |
+| [**OpenAPPA**](https://github.com/archestra-ai/OpenAPPA) | Fixed Hugging Face login detection on Windows | [Merged, #572](https://github.com/archestra-ai/OpenAPPA/pull/572) |
 
 ## Featured projects
 
@@ -32,6 +42,6 @@ I'm a final-year B.Tech student at Geethanjali College of Engineering and Techno
 ## Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/snake.svg" alt="Snake animation eating my contribution graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/profile-3d-dark.svg" />
+  <img src="https://raw.githubusercontent.com/S-Venky-06/S-Venky-06/output/profile-3d-light.svg" alt="3D chart of my GitHub contributions over the past year" />
 </picture>
