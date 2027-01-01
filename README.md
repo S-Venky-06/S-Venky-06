@@ -49,15 +49,15 @@ I'm a final-year B.Tech student at Geethanjali College of Engineering and Techno
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=threejs" width="44" height="44" alt="" /><br />Three.js</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=nodejs" width="44" height="44" alt="" /><br />Node.js</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=express" width="44" height="44" alt="" /><br />Express</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=flask" width="44" height="44" alt="" /><br />Flask</td>
-    <td align="center" width="120"><img src="https://skillicons.dev/icons?i=sklearn" width="44" height="44" alt="" /><br />scikit-learn</td>
-  </tr>
-  <tr>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=sqlite" width="44" height="44" alt="" /><br />SQLite</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=dynamodb" width="44" height="44" alt="" /><br />DynamoDB</td>
+  </tr>
+  <tr>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="" /><br />AWS</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=docker" width="44" height="44" alt="" /><br />Docker</td>
     <td align="center" width="120"><img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="" /><br />Git</td>
+    <td align="center" width="120"><img src="https://avatars.githubusercontent.com/u/13752566?s=96&amp;v=4" width="44" height="44" alt="" /><br />Wazuh</td>
+    <td align="center" width="120"><img src="https://avatars.githubusercontent.com/u/95911680?s=96&amp;v=4" width="44" height="44" alt="" /><br />DFIR-IRIS</td>
   </tr>
 </table>
 
